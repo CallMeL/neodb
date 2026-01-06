@@ -57,6 +57,7 @@ class IdType(models.TextChoices):  # values must be in lowercase
     GoogleBooks = "googlebooks", _("Google Books")
     DoubanBook = "doubanbook", _("Douban Book")
     DoubanBook_Work = "doubanbook_work", _("Douban Book Work")
+    DoubanCollection = "doubancollection", _("Douban Collection")
     DoubanMovie = "doubanmovie", _("Douban Movie")
     DoubanMusic = "doubanmusic", _("Douban Music")
     DoubanGame = "doubangame", _("Douban Game")
