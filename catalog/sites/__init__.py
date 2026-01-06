@@ -9,6 +9,7 @@ from .bibliotek_dk import BibliotekDK_Edition, BibliotekDK_Work
 from .bookstw import BooksTW
 from .discogs import DiscogsMaster, DiscogsRelease
 from .douban_book import DoubanBook
+from .douban_collection import DoubanCollection
 from .douban_drama import DoubanDrama
 from .douban_game import DoubanGame
 from .douban_movie import DoubanMovie
@@ -44,6 +45,7 @@ __all__ = [
     "DiscogsMaster",
     "DiscogsRelease",
     "DoubanBook",
+    "DoubanCollection",
     "DoubanDrama",
     "DoubanGame",
     "DoubanMovie",
